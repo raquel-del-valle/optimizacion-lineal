@@ -26,3 +26,7 @@ Ejecución de la automatización desde terminal:
 ```bash
 python3 gen-1.py <fichero-entrada.in> <fichero-salida.dat>
 python3 gen-2.py <fichero-entrada.in> <fichero-salida.dat>
+```
+
+## Documentación Técnica
+Para profundizar en el modelado algebraico lineal, la justificación de las restricciones y el análisis detallado de la complejidad y verificación de las soluciones de optimización, puedes consultar la [Memoria Técnica de la Práctica 1](./memoria.pdf).
